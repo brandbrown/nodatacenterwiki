@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-10T04-08-51-pdd-online-case",
+  "date": "2026-12-10T04:08:51.165Z",
+  "source": "Phoenix PDDOnline (legacy KIVA) - case 23-1632",
+  "sourceId": "pdd-online-case",
+  "kind": "change",
+  "title": "Change detected: Phoenix PDDOnline (legacy KIVA) - case 23-1632",
+  "summary": "The monitored content at this source changed since the last scan. Automated analysis will summarize what changed. Preview: \"Sorry! The requested service is currently undergoing maintenance. Please check back soon. For questions/concerns, please contact City Customer Service, Monday to Friday, 8:00 AM to 5:00 PM, at 602-262-6011 Copyright © City of Phoenix All ri...\"",
+  "url": "https://apps-secure.phoenix.gov/PDD",
+  "domains": [
+    "legal"
+  ],
+  "analyzed": false
+}
